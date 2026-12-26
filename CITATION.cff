@@ -1,0 +1,119 @@
+
+cff-version: 1.2.0
+
+message: >-
+  If you use, cite, evaluate, reference, or build upon A.E.G.I.S.-∞™ V5,
+  please cite the version-specific consolidated Zenodo publication
+  identified in this file. The version-specific DOI identifies the
+  V5.2.0 publication record. For citation of the complete Zenodo
+  version history, use the all-versions DOI listed under identifiers.
+  Please distinguish the consolidated publication from its four
+  independently versioned release archives and the unified portfolio
+  archive. Citation does not grant any commercial, reproduction,
+  redistribution, modification, sublicensing, or implementation rights.
+
+title: >-
+  BIDYUT MAZUMDAR | FAIR+D CANON™ A.E.G.I.S.-∞™
+  (Adaptive Escalation & Geo-Intelligence Sovereignty Standard)
+  V5 — Unified Global Commercial Intellectual Property Portfolio:
+  Proprietary Technology Assets, Software Implementations,
+  IP Licensing and Royalty Architecture
+
+type: software
+
+authors:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: "https://orcid.org/0009-0007-5615-3558"
+
+contact:
+  - family-names: Mazumdar
+    given-names: Bidyut
+    orcid: "https://orcid.org/0009-0007-5615-3558"
+
+abstract: >-
+  A.E.G.I.S.-∞™ V5 is a consolidated proprietary commercial
+  technology intellectual property portfolio developed by
+  Bidyut Mazumdar under the FAIR+D Canon™ technology identity.
+
+  The V5 publication is represented by one consolidated Zenodo
+  record containing five deposited ZIP archives: four independently
+  versioned releases (V5.0.0, V5.1.0, V5.1.1 and V5.2.0), together
+  with one unified portfolio distribution. The current consolidated
+  record identifies V5.2.0 as its record version.
+
+  Depending on the individual archive, the documented portfolio
+  scope includes technology architecture, mathematical and
+  algorithmic specifications, software reference implementations,
+  structured schemas, technology asset engineering, rights-provenance
+  documentation, commercial licensing administration structures,
+  specified royalty calculation and reconciliation components,
+  and release documentation.
+
+  The five-archive publication structure preserves the distinction
+  between independently versioned releases and the unified portfolio
+  distribution. The unified archive does not replace the identity
+  or historical boundaries of the standalone releases.
+
+  The presence, implementation status, maturity and operational
+  capabilities of individual components are limited to the actual
+  contents and supporting evidence of their corresponding archives.
+  A specification is not, by itself, proof of complete implementation.
+  Automated testing does not constitute independent certification.
+  File checksums establish integrity relative to a known reference,
+  not legal ownership, technical correctness or commercial validity.
+
+  The publication does not establish ownership of third-party
+  materials, patent rights, independent certification, production
+  deployment, customer adoption, executed licensing agreements
+  or realized royalty revenue.
+
+  Commercial permissions relating to eligible proprietary materials
+  require separate written authorization or an applicable executed
+  agreement, subject to documented provenance, applicable law and
+  third-party rights. Citation of this publication does not itself
+  grant any licence or commercial authorization.
+
+version: "5.2.0"
+
+date-released: "2026-12-05"
+
+doi: "10.5281/zenodo.24868369"
+
+url: "https://zenodo.org/records/24868369"
+
+repository-code: "https://github.com/BidyutMazumdar/aegis-infinity-system"
+
+identifiers:
+  - description: >-
+      All-versions DOI for the A.E.G.I.S.-∞™ Zenodo publication
+      lineage. It identifies the version family and resolves
+      to the latest applicable version.
+    type: doi
+    value: "10.5281/zenodo.19254478"
+
+keywords:
+  - "A.E.G.I.S.-∞™"
+  - "FAIR+D Canon™"
+  - "Commercial Technology Intellectual Property"
+  - "Proprietary Software Portfolio"
+  - "Software Reference Implementations"
+  - "Technology Architecture"
+  - "Algorithmic Specifications"
+  - "Mathematical Specifications"
+  - "Technology Asset Engineering"
+  - "Intellectual Property Asset Registry"
+  - "Rights Provenance"
+  - "Intellectual Property Governance"
+  - "Commercial Licensing Architecture"
+  - "License Scope Validation"
+  - "Royalty Calculation"
+  - "Royalty Reconciliation"
+  - "Technology Family Classification"
+  - "Release Governance"
+  - "Version Control"
+  - "Artifact Integrity"
+  - "Computational Verification"
+  - "Software Documentation"
+  - "Technology Licensing"
+  - "Commercial Intellectual Property Management"
